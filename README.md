@@ -16,9 +16,6 @@ Dark and light themes built from the [Oxygen UI](https://wso2.github.io/oxygen-u
 
 ![Oxygen Light](images/screenshot-light.png)
 
-## Edit
-Change colours in `build.py`, then run `python3 build.py` to regenerate `themes/*.json`.
-
 ## Try it
 - Open this folder in VS Code and press F5. In the Extension Development Host window, pick
   **Preferences: Color Theme → Oxygen Dark / Oxygen Light**.
