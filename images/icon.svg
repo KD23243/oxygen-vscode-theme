@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<rect width="256" height="256" fill="#050A1C"/>
+<g fill="#FFFFFF" transform="translate(34.7 29.9) scale(0.44)">
+<ellipse cx="236" cy="12.5" rx="71" ry="12.5"/>
+<ellipse cx="316.5" cy="68" rx="65.5" ry="26"/>
+<ellipse cx="356.5" cy="142.5" rx="67.5" ry="30.5"/>
+<ellipse cx="91.5" cy="149" rx="55.5" ry="26"/>
+<ellipse cx="68" cy="223" rx="68" ry="31"/>
+<ellipse cx="91.5" cy="297" rx="55.5" ry="26"/>
+<ellipse cx="356.5" cy="303.5" rx="67.5" ry="30.5"/>
+<ellipse cx="316.5" cy="378" rx="65.5" ry="26"/>
+<ellipse cx="236" cy="433.5" rx="71" ry="12.5"/>
+</g>
+</svg>

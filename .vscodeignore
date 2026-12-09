@@ -1,0 +1,4 @@
+build.py
+images/*.svg
+*.vsix
+scripts/**

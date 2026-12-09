@@ -1,0 +1,49 @@
+{
+  "name": "oxygen-theme",
+  "displayName": "Oxygen Theme",
+  "description": "Dark and light VS Code themes built from the Oxygen UI (Choreo Labs) brand palette.",
+  "version": "0.0.1",
+  "publisher": "kumuditha",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KD23243/oxygen-vscode-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KD23243/oxygen-vscode-theme/issues"
+  },
+  "homepage": "https://github.com/KD23243/oxygen-vscode-theme#readme",
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#050A1C",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Oxygen Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/oxygen-dark-color-theme.json"
+      },
+      {
+        "label": "Oxygen Light",
+        "uiTheme": "vs",
+        "path": "./themes/oxygen-light-color-theme.json"
+      }
+    ]
+  },
+  "keywords": [
+    "theme",
+    "oxygen",
+    "oxygen-ui",
+    "choreo",
+    "dark",
+    "light"
+  ]
+}
