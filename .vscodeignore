@@ -2,3 +2,4 @@ build.py
 images/*.svg
 *.vsix
 scripts/**
+images/screenshot-*.png
